@@ -1,4 +1,4 @@
-# TODO Console App - Phase I
+# The Evolution of Todo App
 
 In-memory console TODO application built with Python 3.13+ following Spec-Driven Development principles.
 
