@@ -1,0 +1,16 @@
+[project]
+name = "todo-console-app"
+version = "0.1.0"
+description = "In-memory console TODO application - Phase I"
+requires-python = ">=3.13"
+dependencies = []
+
+[project.scripts]
+todo = "todo.main:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.uv]
+dev-dependencies = []
